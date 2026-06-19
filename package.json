@@ -1,0 +1,33 @@
+{
+  "name": "sales-orders-cap",
+  "version": "1.0.0",
+  "description": "SAP Cloud Application Programming Model for Sales Orders",
+  "license": "UNLICENSED",
+  "private": true,
+  "dependencies": {
+    "@sap/cds": "^7",
+    "@sap/cds-dk": "^7",
+    "express": "^4",
+    "sqlite3": "^5"
+  },
+  "devDependencies": {
+    "@sap/eslint-config-ui5": "*",
+    "eslint": "*"
+  },
+  "scripts": {
+    "start": "cds-serve",
+    "dev": "cds watch",
+    "test": "cds-test",
+    "build": "cds build --production"
+  },
+  "cds": {
+    "requires": {
+      "db": {
+        "kind": "sqlite",
+        "credentials": {
+          "url": "db.sqlite"
+        }
+      }
+    }
+  }
+}
